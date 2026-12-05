@@ -4,7 +4,6 @@ const skills=[
  {icon:"🧩",name:"Cube Solving",desc:"Learning patterns and solving Rubik's Cubes."},
  {icon:"⚡",name:"Quick Learning",desc:"I tend to understand and pick up new skills quickly."},
  {icon:"💡",name:"Creative Thinking",desc:"Exploring different ideas and approaches."},
- {icon:"💻",name:"Technology",desc:"Interested in computers, websites and digital creativity."}
 ];
 const hobbies=[
  ["📚","Learning New Things","Always curious to discover something new."],
@@ -12,6 +11,7 @@ const hobbies=[
  ["♟️","Playing Chess","Exploring strategies and challenges."],
  ["💻","Exploring Technology","Learning about computers and digital tools."],
  ["🧩","Solving Puzzles","Enjoying logic and problem-solving."]
+  ["🎮","Gaming","Playing Minecraft and other games in my free time."],
 ];
 document.getElementById("skillsGrid").innerHTML=skills.map(s=>`
  <article class="skill-card"><div class="skill-icon">${s.icon}</div><h3>${s.name}</h3><p>${s.desc}</p></article>
