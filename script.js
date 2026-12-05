@@ -3,13 +3,14 @@ const skills=[
  {icon:"♟️",name:"Chess",desc:"Enjoying strategy, problem-solving and critical thinking."},
  {icon:"🧩",name:"Cube Solving",desc:"Learning patterns and solving Rubik's Cubes."},
  {icon:"⚡",name:"Quick Learning",desc:"I tend to understand and pick up new skills quickly."},
- {icon:"💡",name:"Creative Thinking",desc:"Exploring different ideas and approaches."}
+ {icon:"💡",name:"Creative Thinking",desc:"Exploring different ideas and approaches."},
+ {icon:"💻",name:"Technology",desc:"Interested in computers, websites and digital creativity."}
 ];
 const hobbies=[
  ["📚","Learning New Things","Always curious to discover something new."],
  ["🎨","Drawing","Enjoying art and creative expression."],
  ["♟️","Playing Chess","Exploring strategies and challenges."],
- ["🎮","Gaming","Playing Minecraft and other games in my free time."],
+ ["💻","Exploring Technology","Learning about computers and digital tools."],
  ["🧩","Solving Puzzles","Enjoying logic and problem-solving."]
 ];
 document.getElementById("skillsGrid").innerHTML=skills.map(s=>`
