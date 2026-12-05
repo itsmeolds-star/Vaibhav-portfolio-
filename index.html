@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090f">
+  <meta name="description" content="Vaibhav's personal portfolio">
+  <title>Vaibhav | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a class="logo" href="#">V<span>.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  <nav id="navLinks">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#hobbies">Hobbies</a><a href="#video">Video</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-content reveal">
+    <div class="status"><span></span> PERSONAL PORTFOLIO</div>
+    <p class="eyebrow">HELLO, WORLD!</p>
+    <h1>I'm <span>Vaibhav.</span></h1>
+    <h2>A curious mind. A quick learner.</h2>
+    <p class="description">An introverted person with endless curiosity. I enjoy exploring new things, learning different skills and expressing my creativity.</p>
+    <div class="hero-buttons">
+      <a href="#about" class="primary-btn">Explore More ↗</a>
+      <a href="#video" class="secondary-btn">Watch Introduction</a>
+    </div>
+  </div>
+  <div class="hero-decoration">V.</div>
+</section>
+<section id="about" class="section reveal">
+  <div class="section-label">01 / ABOUT ME</div>
+  <h2>A little about <span>myself.</span></h2>
+  <div class="about-card">
+    <p>I'm Vaibhav, an introverted person who enjoys discovering new things and exploring different areas of interest.</p>
+    <p>I tend to pick up new skills quickly and enjoy challenging myself with things I've never tried before.</p>
+    <p>From creativity to technology, I'm always curious about what I can learn next.</p>
+  </div>
+</section>
+<section id="skills" class="section reveal">
+  <div class="section-label">02 / MY SKILLS</div>
+  <h2>Things I enjoy <span>doing.</span></h2>
+  <div class="grid" id="skillsGrid"></div>
+</section>
+<section id="hobbies" class="section reveal">
+  <div class="section-label">03 / MY HOBBIES</div>
+  <h2>What I do in my <span>free time.</span></h2>
+  <div class="hobby-list" id="hobbiesList"></div>
+</section>
+<section id="video" class="section reveal">
+  <div class="section-label">04 / INTRODUCTION</div>
+  <h2>My story, <span>in my words.</span></h2>
+  <p class="section-description">Get to know me a little better through my introduction video.</p>
+  <div class="video-card">
+    <video id="introVideo" controls playsinline preload="metadata">
+      <source id="videoSource" src="" type="video/mp4">
+      Your browser does not support video.
+    </video>
+    <div id="videoPlaceholder" class="video-placeholder">
+      <div class="play-icon">▶</div><h3>No video added yet</h3>
+      <p>Choose your introduction video below.</p>
+    </div>
+    <label class="upload-btn" for="videoUpload">＋ Add / Change Video</label>
+    <input type="file" id="videoUpload" accept="video/mp4,video/webm,video/quicktime" hidden>
+    <p class="upload-note">Select a video from your device. This creates a local preview only.</p>
+  </div>
+</section>
+<section class="closing reveal">
+  <p class="section-label">05 / THE JOURNEY CONTINUES</p>
+  <h2>Always learning.<br><span>Always evolving.</span></h2>
+  <p>There's always something new to discover.</p>
+</section>
+</main>
+<footer>
+  <div class="logo">V<span>.</span></div>
+  <p>Designed with curiosity by Vaibhav.</p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

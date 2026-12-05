@@ -1,0 +1,9 @@
+{
+  "name": "Vaibhav",
+  "title": "Personal Portfolio",
+  "description": "An introverted person with a curious mind.",
+  "theme": "dark",
+  "accent": "#a78bfa",
+  "sections": ["Home", "About", "Skills", "Hobbies", "Video"],
+  "video": "assets/intro.mp4"
+}
