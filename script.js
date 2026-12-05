@@ -9,7 +9,6 @@ const hobbies=[
  ["📚","Learning New Things","Always curious to discover something new."],
  ["🎨","Drawing","Enjoying art and creative expression."],
  ["♟️","Playing Chess","Exploring strategies and challenges."],
- ["💻","Exploring Technology","Learning about computers and digital tools."],
  ["🧩","Solving Puzzles","Enjoying logic and problem-solving."]
   ["🎮","Gaming","Playing Minecraft and other games in my free time."],
 ];
